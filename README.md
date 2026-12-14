@@ -95,7 +95,9 @@ Las entradas inválidas se solicitan de nuevo; el fin de entrada termina limpiam
 ```powershell
 mvn spring-boot:run
 # O ejecutar el JAR
-java -jar target/rest-service-0.0.1-SNAPSHOT.jar
+java -cp target/classes com.example.restservice.exercises.ExercisesRunner
+;
+mvn spring-boot:run
 ```
 
 Abre [Java Learning Lab](http://localhost:8080/). Los formularios consumen el
@@ -134,16 +136,7 @@ Entradas inválidas o ausentes devuelven HTTP 400 con Problem Details y detail
 comprensible. Abre [http/exercises.http](http/exercises.http) en IntelliJ para
 ejecutar ejemplos válidos e inválidos.
 
-## Validación y dependencias
-
-Consulta [la validación real](docs/VALIDATION.md) para resultados, inventario y
-evidencias de formación, y [la revisión de seguridad](docs/SECURITY.md) para
-alertas pendientes. No se desactivan inspecciones ni se sobrescriben versiones
-transitivas administradas por Boot.
-
-```powershell
-mvn dependency:tree
-```
+ 
 
 target/, .idea/, logs, .env y formatos habituales de claves están ignorados.
 Revisa el diff antes del commit: .gitignore no protege secretos ya versionados.
