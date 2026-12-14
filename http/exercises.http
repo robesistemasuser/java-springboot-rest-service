@@ -1,0 +1,22 @@
+@baseUrl = http://localhost:8080
+
+### Hello World predeterminado
+GET {{baseUrl}}/greeting
+
+### Hello World personalizado
+GET {{baseUrl}}/greeting?name=Roberto
+
+### Lasagna valida
+GET {{baseUrl}}/api/exercises/lasagna?layers=2&minutes=30
+
+### Lasagna invalida - HTTP 400
+GET {{baseUrl}}/api/exercises/lasagna?layers=-1&minutes=41
+
+### Annalyn favorable
+GET {{baseUrl}}/api/exercises/annalyn?knight=false&archer=false&prisoner=true&dog=true
+
+### Annalyn desfavorable
+GET {{baseUrl}}/api/exercises/annalyn?knight=true&archer=true&prisoner=false&dog=false
+
+### Annalyn invalida - HTTP 400
+GET {{baseUrl}}/api/exercises/annalyn?knight=awake&archer=false&prisoner=true&dog=false

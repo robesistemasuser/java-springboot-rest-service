@@ -1,6 +1,7 @@
-package com.example.restservice;
+package com.example.restservice.exercises.helloworld;
 
 import java.util.concurrent.atomic.AtomicLong;
+
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -8,8 +9,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class GreetingController {
 
-    private static final String template = "Hello, %s!";
     private final AtomicLong counter = new AtomicLong();
+    private final Greeter greeter = new Greeter();
 
     @GetMapping("/greeting")
     public Greeting greeting(
@@ -18,7 +19,7 @@ public class GreetingController {
 
         return new Greeting(
                 counter.incrementAndGet(),
-                String.format(template, name)
+                greeter.getGreeting(name)
         );
     }
 }

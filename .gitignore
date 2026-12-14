@@ -33,3 +33,13 @@ build/
 .vscode/
 
 .idea/
+
+### Local execution and credentials ###
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Laboratorio interactivo de ejercicios Java de Exercism.">
+  <title>Java Learning Lab</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">J<span> / </span>LAB</a><span class="stack">JAVA 21 <span>•</span> SPRING BOOT 4.1.3</span></header>
+  <main>
+    <div class="intro"><p class="eyebrow">APRENDER. EXPERIMENTAR. CONSTRUIR.</p><h1>Java Learning Lab<span>.</span></h1><p>Tres ejercicios, una idea: aprender Java practicando.<br>Explora las reglas y consulta los resultados en tiempo real.</p></div>
+    <nav aria-label="Ejercicios" class="navigation">
+      <button type="button" data-panel="hello" aria-pressed="true" aria-controls="hello"><span>01</span> Hello World</button>
+      <button type="button" data-panel="lasagna" aria-pressed="false" aria-controls="lasagna"><span>02</span> Lasagna</button>
+      <button type="button" data-panel="annalyn" aria-pressed="false" aria-controls="annalyn"><span>03</span> Annalyn's Infiltration</button>
+    </nav>
+    <section id="hello" class="exercise" aria-labelledby="hello-title">
+      <div class="description"><p class="eyebrow">EJERCICIO 01 / STRINGS</p><h2 id="hello-title">Todo empieza<br>con un saludo.</h2><p>Tu primer paso en Java. Escribe tu nombre para recibir un saludo personalizado o deja el campo vacío para saludar al mundo.</p><span class="endpoint">GET /greeting</span></div>
+      <div class="workspace"><form id="hello-form"><label for="name">Tu nombre <span class="optional">(opcional)</span></label><input id="name" name="name" autocomplete="given-name" placeholder="Por ejemplo, Roberto"><button class="primary" type="submit">Generar saludo <span aria-hidden="true">↗</span></button></form><p class="status" role="status" aria-live="polite"></p><div class="results" aria-live="polite"><p class="placeholder">Tu próximo “Hello, World!” aparecerá aquí.</p></div></div>
+    </section>
+    <section id="lasagna" class="exercise" aria-labelledby="lasagna-title" hidden>
+      <div class="description"><p class="eyebrow">EJERCICIO 02 / NÚMEROS Y MÉTODOS</p><h2 id="lasagna-title">Una receta<br>para practicar.</h2><p>La lasagna necesita 40 minutos de horno y 2 minutos de preparación por capa. Consulta cuánto falta y cuánto tiempo llevas.</p><span class="endpoint">GET /api/exercises/lasagna</span></div>
+      <div class="workspace"><form id="lasagna-form"><label for="layers">Número de capas</label><input id="layers" name="layers" type="number" min="0" max="1073741803" step="1" value="2" required><label for="minutes">Minutos transcurridos en el horno</label><input id="minutes" name="minutes" type="number" min="0" max="40" step="1" value="30" required><button class="primary" type="submit">Calcular <span aria-hidden="true">↗</span></button></form><p class="status" role="status" aria-live="polite"></p><div class="results cards" aria-live="polite"><p class="placeholder">Prepara los ingredientes de tu cálculo.</p></div></div>
+    </section>
+    <section id="annalyn" class="exercise" aria-labelledby="annalyn-title" hidden>
+      <div class="description"><p class="eyebrow">EJERCICIO 03 / LÓGICA BOOLEANA</p><h2 id="annalyn-title">Planea el<br>próximo movimiento.</h2><p>Ayuda a Annalyn a rescatar a su amigo. Cambia el estado de los personajes y descubre qué acciones permite el escenario.</p><span class="endpoint">GET /api/exercises/annalyn</span></div>
+      <div class="workspace"><form id="annalyn-form"><fieldset><legend>Configura el escenario</legend><label class="check" for="knight"><input id="knight" name="knight" type="checkbox"> Caballero despierto</label><label class="check" for="archer"><input id="archer" name="archer" type="checkbox"> Arquero despierto</label><label class="check" for="prisoner"><input id="prisoner" name="prisoner" type="checkbox" checked> Prisionero despierto</label><label class="check" for="dog"><input id="dog" name="dog" type="checkbox" checked> Perro presente</label></fieldset><button class="primary" type="submit">Evaluar escenario <span aria-hidden="true">↗</span></button></form><p class="status" role="status" aria-live="polite"></p><div class="results cards" aria-live="polite"><p class="placeholder">Cada decisión cambia las posibilidades.</p></div></div>
+    </section>
+    <aside class="note"><span class="dot"></span> Lógica ejecutada en Java · Resultados recibidos mediante REST</aside>
+  </main>
+  <footer><span>Java Learning Lab / Formación Java & Spring Boot</span><span>Ejercicios del track Java de Exercism</span></footer>
+</body>
+</html>
